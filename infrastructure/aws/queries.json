@@ -1,0 +1,23 @@
+[
+    {
+        "name": "SockShop/VolumePorServico",
+        "queryString": "filter @logStream != \"teste-infraestrutura\" | stats count(*) by @logStream",
+        "logGroupNames": [
+            "/sock-shop/microservices"
+        ]
+    },
+    {
+        "name": "SockShop/RastreamentoCorrelationId",
+        "queryString": "fields @timestamp, @logStream, correlation_id, @message | filter correlation_id = \"SUBSTITUIR_ID\" | sort @timestamp asc",
+        "logGroupNames": [
+            "/sock-shop/microservices"
+        ]
+    },
+    {
+        "name": "SockShop/ErrosPorServico",
+        "queryString": "filter @logStream != \"teste-infraestrutura\" | filter @message like /(?i)(error|exception|fatal)/ | stats count(*) by bin(5m), @logStream",
+        "logGroupNames": [
+            "/sock-shop/microservices"
+        ]
+    }
+]
