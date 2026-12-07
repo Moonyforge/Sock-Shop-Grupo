@@ -1,0 +1,27 @@
+services:
+  front-end:
+    logging:
+      driver: awslogs
+      options:
+        awslogs-region: us-east-1
+        awslogs-group: /sock-shop/microservices
+        awslogs-stream: front-end
+
+  carts:
+    logging:
+      driver: awslogs
+      options:
+        awslogs-region: us-east-1
+        awslogs-group: /sock-shop/microservices
+        awslogs-stream: carts
+
+  orders:
+    logging:
+      driver: awslogs
+      options:
+        awslogs-region: us-east-1
+        awslogs-group: /sock-shop/microservices
+        awslogs-stream: orders
+
+
+
