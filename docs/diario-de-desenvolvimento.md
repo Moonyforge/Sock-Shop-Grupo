@@ -66,3 +66,34 @@ Os próximos registros deverão apresentar:
 ## 4. Observações
 
 Este diário será atualizado durante o desenvolvimento do projeto, mantendo o histórico das atividades e dos resultados alcançados por cada integrante.
+
+---
+
+## 5. Registro — Organização e preparação da apresentação final
+
+**Responsável:** Monyelly
+
+**Atividades realizadas:**
+- Integração da documentação arquitetural à branch de trabalho.
+- Integração dos arquivos de infraestrutura AWS e observabilidade.
+- Publicação das alterações no GitHub.
+- Organização do roteiro individual da apresentação.
+- Gravação da participação individual em vídeo.
+
+**Commit de integração:** `4d63630`.
+
+**Status:** Parte individual da apresentação gravada. Montagem do vídeo coletivo e integração das contribuições finais pendentes.
+ nano docs/diario-de-desenvolvimento.md
+
+
+Utilize "fg" para retornar ao nano.
+
+[2]+  Parado                  nano docs/diario-de-desenvolvimento.md
+monyellyr@mony:~/Projetos/Sock-Shop-Grupo$ git status --short
+ M docs/diario-de-desenvolvimento.md
+?? docs/.diario-de-desenvolvimento.md.swp
+?? docs/apresentacao/
+monyellyr@mony:~/Projetos/Sock-Shop-Grupo$ ls -l docs/apresentacao/
+total 4
+-rw-r--r-- 1 monyellyr monyellyr 1574 dez  8 20:39 roteiro-monyelly.md
+monyellyr@mony:~/Projetos/Sock-Shop-Grupo$ 
